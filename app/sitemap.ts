@@ -14,6 +14,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // que ele aprende a ignorar. Atualizar esta data a mao quando o conteudo
   // mudar de verdade e mais honesto e mais eficaz.
   const ULTIMA_REVISAO = new Date('2026-11-10');
+
+  /**
+   * URLs-suprimidas: o Google rastreou e decidiu nao indexar.
+   *
+   * Nao e para esconder problema — e o contrario. Cada URL no sitemap e um
+   * convite para o Googlebot gastar rastreamento; repetir o convite para uma
+   * pagina que ele ja recusou tres vezes ("Rastreada, mas nao indexada") faz o
+   * site inteiro parecer menos confiavel. A pagina continua no ar e linkada,
+   * so deixa de ser anunciada aqui ate ser reescrita de verdade.
+   *
+   * Regra para entrar nesta lista: o Search Console mostrou "Rastreada, mas
+   * nao indexada" por mais de 30 dias E a pagina e curta/genérica o bastante
+   * para o Google ter razao. Se o conteudo for reescrito, sair daqui.
+   */
+  const SUPRIMIDAS = new Set<string>([
+    // preencher com caminhos como '/en/privacy' quando houver dado do GSC
+  ]);
   const entries: MetadataRoute.Sitemap = [];
 
   // Home por locale
@@ -87,5 +104,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  return entries;
+  return entries.filter((e) => {
+    try {
+      const caminho = new URL(e.url).pathname;
+      return !SUPRIMIDAS.has(caminho);
+    } catch {
+      return true;
+    }
+  });
 }
