@@ -11,8 +11,48 @@ import type { NextRequest } from 'next/server';
 export const DEFAULT_LOCALE = 'en';
 export const RETIRED_LOCALES = ['es', 'pt', 'de', 'fr', 'ja'] as const;
 
+/**
+ * Host canonico e protocolo.
+ *
+ * POR QUE ISSO ESTA AQUI E NAO SO NO CLOUDFLARE
+ *
+ * O site responde 200 em http://iatools.online/en — sem redirect para https.
+ * HSTS resolve para quem ja visitou, mas o Googlebot faz a primeira visita em
+ * http e registra a pagina em duas versoes. O Next nao tem como forcar o
+ * protocolo (ele nao ve o esquema atras do proxy), entao a decisao fica aqui:
+ * o cabecalho `x-forwarded-proto` diz qual foi o esquema usado.
+ *
+ * Regra: http -> https (301) e www -> apex (301), sempre na mesma origem,
+ * antes de qualquer outra coisa, para nao encadear com os redirects de locale.
+ */
+function origemCanonica(req: NextRequest): URL | null {
+  // O host vem do cabecalho, nao de req.nextUrl: atras do Worker/proxy o
+  // nextUrl pode carregar o endereco interno (localhost:3000) e o visitante
+  // seria mandado para um lugar que nao existe. Mesmo cuidado do /go.
+  const hostBruto = (req.headers.get('x-forwarded-host') || req.headers.get('host') || '').toLowerCase();
+  const host = hostBruto.replace(/^www\./, '');
+  const proto = (req.headers.get('x-forwarded-proto') || '').toLowerCase();
+  const precisaHttps = proto === 'http';
+  const precisaApex = hostBruto.startsWith('www.');
+  if (!precisaHttps && !precisaApex) return null;
+  if (!host) return null;
+
+  const { pathname, search } = req.nextUrl;
+  return new URL(`https://${host}${pathname}${search}`);
+}
+
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
+
+  // Fora do matcher de conteudo: arquivos e APIs nao devem ser redirecionados.
+  if (pathname.startsWith('/_next') || pathname.startsWith('/api')) {
+    return NextResponse.next();
+  }
+
+  const canonica = origemCanonica(req);
+  if (canonica) {
+    return NextResponse.redirect(canonica, 301);
+  }
 
   if (pathname.startsWith('/_next') || pathname.startsWith('/api') || pathname.startsWith('/go')) {
     return NextResponse.next();
