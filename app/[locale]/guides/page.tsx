@@ -8,7 +8,7 @@ import { guiasCriados } from '@/lib/cms/criados';
 import { canonical, breadcrumbs, SITE_URL } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Guides — how to buy software without getting burned',
+  title: 'Guides — How to Buy Software Without Regret',
   description:
     'Plain-English guides on choosing tools, picking a first email platform, and understanding how affiliate commissions actually work. No jargon, no promises.',
   alternates: { canonical: `${SITE_URL}/en/guides` },

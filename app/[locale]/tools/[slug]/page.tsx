@@ -31,7 +31,7 @@ import RemoveBg from '@/components/tools/RemoveBg';
 import TextToSpeech from '@/components/tools/TextToSpeech';
 import ResumeBuilder from '@/components/tools/ResumeBuilder';
 
-import GenericToolRunner from '@/components/tools/GenericToolRunner';
+import FerramentaEmConstrucao from '@/components/tools/FerramentaEmConstrucao';
 import ToolVideo from '@/components/ToolVideo';
 import { VIDEO_TOOLS } from '@/lib/videoTools';
 import { TOOLS } from '@/lib/data';
@@ -132,7 +132,10 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
       case 'resume-builder':
         return <ResumeBuilder />;
       default:
-        return <GenericToolRunner name={tool.name} />;
+        // Ferramenta no catalogo sem componente: em producao nao pode existir
+        // pagina que finge funcionar (ver FerramentaEmConstrucao). Em
+        // desenvolvimento, mostra o aviso para quem esta construindo.
+        return <FerramentaEmConstrucao name={tool.name} slug={tool.slug} />;
     }
     
   };

@@ -28,7 +28,7 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
               Terms of Service
             </h1>
             <p className="text-xs text-[var(--color-ink-muted)] mt-2">
-              Last updated: November 10, 2026 · Applies to the English edition at iatools.online
+              Last updated: October 18, 2026 · Applies to the English edition at iatools.online
             </p>
           </div>
 

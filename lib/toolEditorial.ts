@@ -109,7 +109,7 @@ export function ctaResolvido(cta: ToolAffiliateCta): ToolAffiliateCta {
 export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
 
   'qr-generator': {
-    metaTitle: 'Free QR Code Generator — No Signup, No Expiry',
+    metaTitle: 'Free QR Code Generator — No Signup',
     metaDescription:
       'Create a static QR code for a URL, Wi-Fi password or plain text. PNG download, no account, no redirect server, no scan limit. Runs entirely in your browser.',
     keyword: 'free qr code generator',
@@ -139,7 +139,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'password-generator': {
-    metaTitle: 'Strong Password Generator — Random, Local, Free',
+    metaTitle: 'Strong Password Generator — Local, Free',
     metaDescription:
       'Generate a high-entropy password with your browser own crypto API. Choose length and character set. Nothing is sent to a server, nothing is stored or logged.',
     keyword: 'strong password generator',
@@ -167,7 +167,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'word-counter': {
-    metaTitle: 'Word & Character Counter — Live, Private, Free',
+    metaTitle: 'Word & Character Counter — Live & Private',
     metaDescription:
       'Count words, characters and sentences as you type, with reading time and keyword density. Nothing is uploaded — the counting happens in your browser.',
     keyword: 'word counter',
@@ -197,7 +197,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'unit-converter': {
-    metaTitle: 'Unit Converter — Length, Weight, Area, Temperature',
+    metaTitle: 'Unit Converter — Length, Weight, Temperature',
     metaDescription:
       'Convert length, weight, area and temperature instantly, with the exact formula shown for each result. No rounding surprises, no upload, works offline.',
     keyword: 'unit converter',
@@ -225,7 +225,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'color-picker': {
-    metaTitle: 'Color Picker & Palette Generator — HEX, RGB, HSL',
+    metaTitle: 'Color Picker & Palette — HEX, RGB, HSL',
     metaDescription:
       'Pick a color and get HEX, RGB and HSL values instantly, with contrast checking against white and black. Free, no signup, runs in your browser.',
     keyword: 'color picker hex rgb hsl',
@@ -255,7 +255,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'pdf-to-jpg': {
-    metaTitle: 'PDF to JPG Converter — Free, No Upload, No Watermark',
+    metaTitle: 'PDF to JPG — Free, No Upload, No Watermark',
     metaDescription:
       'Turn each PDF page into a JPG image at the resolution you choose. No upload, no watermark, no page limit. The file never leaves your device.',
     keyword: 'pdf to jpg converter free',
@@ -286,7 +286,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'jpg-to-pdf': {
-    metaTitle: 'JPG to PDF Converter — Free, Order and Margins',
+    metaTitle: 'JPG to PDF — Free, Keep Order & Margins',
     metaDescription:
       'Combine JPG or PNG images into a single PDF, in the order you set, with page size and margins. No upload, no watermark, no account required.',
     keyword: 'jpg to pdf converter',
@@ -317,7 +317,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'compress-pdf': {
-    metaTitle: 'Compress PDF Online — Free, No Upload, No Watermark',
+    metaTitle: 'Compress PDF — Free, No Upload, No Watermark',
     metaDescription:
       'Reduce PDF file size by resampling images and stripping redundant data. Choose the quality level and compare the result before you save. No upload.',
     keyword: 'compress pdf online free',
@@ -379,7 +379,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'remove-bg': {
-    metaTitle: 'Remove Image Background — Free, No Upload, No Signup',
+    metaTitle: 'Remove Image Background — Free, No Signup',
     metaDescription:
       'Remove the background from a photo in your browser and download a clean transparent PNG. No upload, no account, no watermark and no daily limit.',
     keyword: 'remove background from image free',
@@ -410,7 +410,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'image-compressor': {
-    metaTitle: 'Image Compressor — Reduce JPG, PNG, WebP Size Free',
+    metaTitle: 'Image Compressor — Shrink JPG, PNG, WebP',
     metaDescription:
       'Shrink JPG, PNG and WebP files by choosing a quality level, with a before-and-after preview of both file size and detail. No upload, no watermark.',
     keyword: 'compress image online free',
@@ -440,7 +440,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'age-calculator': {
-    metaTitle: 'Age Calculator — Exact Age in Years, Months, Days',
+    metaTitle: 'Age Calculator — Years, Months and Days',
     metaDescription:
       'Calculate exact age from a birth date, plus days between two dates and the weekday someone was born. Handles leap years correctly. Free, no signup.',
     keyword: 'age calculator exact age',
@@ -468,7 +468,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'resume-builder': {
-    metaTitle: 'Free Resume Builder — Printable, No Signup, No Watermark',
+    metaTitle: 'Free Resume Builder — Printable, No Signup',
     metaDescription:
       'Build a clean, printable one-page resume in your browser and save it as a PDF file. No account, no subscription and no watermark on the result.',
     keyword: 'free resume builder no watermark',
@@ -498,7 +498,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'text-to-speech': {
-    metaTitle: 'Text to Speech Online — Free, Browser Voices, No Upload',
+    metaTitle: 'Text to Speech — Free Browser Voices',
     metaDescription:
       'Convert text to speech with the voices already installed on your device. Adjust rate and pitch, play or pause. No upload, no account, no character limit.',
     keyword: 'text to speech online free',
@@ -528,7 +528,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'url-shortener': {
-    metaTitle: 'Clean URL & Link Cleaner — Strip Tracking Parameters',
+    metaTitle: 'Link Cleaner — Strip Tracking Parameters',
     metaDescription:
       'Remove UTM, fbclid and other tracking parameters from a link and read what remains. Not a redirect service — your links keep pointing to the real destination.',
     keyword: 'remove tracking parameters from url',
@@ -556,7 +556,7 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
   },
 
   'bulk-studio': {
-    metaTitle: 'Bulk Image Studio — Process 100 Images Offline, Free',
+    metaTitle: 'Bulk Image Studio — 100 Images, Offline',
     metaDescription:
       'Resize, compress and convert many images at once in your browser, then download them as a ZIP. No upload, no account, no batch limit, no watermark.',
     keyword: 'bulk image converter offline',
