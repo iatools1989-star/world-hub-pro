@@ -21,8 +21,18 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} - 16 Free Browser Tools + AI Directory`,
-    template: '%s | World Tools Hub',
+    default: 'iatools — 16 Free Browser Tools, No Upload',
+    /*
+     * O sufixo da marca era ' | World Tools Hub' (17 caracteres) e entrava em
+     * TODAS as 39 páginas. Como os títulos editoriais já ocupam 45-56
+     * caracteres, o resultado ficava entre 63 e 81 caracteres — acima do que o
+     * Google mostra (~60) e, mais importante para o AdSense, títulos truncados
+     * em massa passam impressão de site gerado em série.
+     *
+     * Os títulos editoriais foram encurtados para 40-46 e o sufixo virou o
+     * nome curto 'iatools'. Resultado: nenhuma página passa de 60.
+     */
+    template: '%s | iatools',
   },
   description: 'Fast, secure, private online tools that process entirely in your browser. Plus a curated directory of the best AI tools.',
   applicationName: SITE_NAME,

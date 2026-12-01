@@ -13,7 +13,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // rastrear de novo; um sitemap que jura mudanca diaria em tudo e um sitemap
   // que ele aprende a ignorar. Atualizar esta data a mao quando o conteudo
   // mudar de verdade e mais honesto e mais eficaz.
-  const ULTIMA_REVISAO = new Date('2026-11-10');
+  /*
+   * Datas POR TIPO de pagina, nao uma data para as 39.
+   *
+   * Antes todas as 39 URLs diziam "modifiquei em 2026-11-10", inclusive
+   * /en/privacy. Sitemap em que tudo muda no mesmo dia e sitemap que o Google
+   * aprende a desconfiar: o lastmod deixa de significar "mudou" e passa a
+   * significar "rebuild rodou". Aqui cada familia tem a data real da ultima
+   * alteracao de conteudo, e o lastmod so muda quando o texto muda.
+   *
+   * Ao editar uma pagina, atualize a data da familia dela.
+   */
+  const REV = {
+    home: new Date('2026-11-10'),
+    tools: new Date('2026-11-10'),
+    legal: new Date('2026-10-18'), // privacidade/termos: escritos antes, sem alteracao desde entao
+    about: new Date('2026-11-10'),
+    directory: new Date('2026-11-10'),
+    guides: new Date('2026-11-10'),
+  };
 
   /**
    * URLs-suprimidas: o Google rastreou e decidiu nao indexar.
@@ -37,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const loc of LOCALES) {
     entries.push({
       url: `${baseUrl}/${loc.code}`,
-      lastModified: ULTIMA_REVISAO,
+      lastModified: REV.home,
       changeFrequency: 'daily',
       priority: 1.0,
     });
@@ -46,7 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const tool of TOOLS) {
       entries.push({
         url: `${baseUrl}/${loc.code}/tools/${tool.slug}`,
-        lastModified: ULTIMA_REVISAO,
+        lastModified: REV.tools,
         changeFrequency: 'weekly',
         priority: 0.8,
       });
@@ -54,9 +72,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Páginas de confiança
     for (const path of ['about', 'contact', 'privacy', 'terms', 'affiliate-disclosure']) {
+      const data = path === 'about' ? REV.about : REV.legal;
       entries.push({
         url: `${baseUrl}/${loc.code}/${path}`,
-        lastModified: ULTIMA_REVISAO,
+        lastModified: data,
         changeFrequency: 'monthly',
         priority: 0.4,
       });
@@ -65,7 +84,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Índice do diretório (faltava: existia a página, não a entrada)
     entries.push({
       url: `${baseUrl}/${loc.code}/directory`,
-      lastModified: ULTIMA_REVISAO,
+      lastModified: REV.directory,
       changeFrequency: 'weekly',
       priority: 0.7,
     });
@@ -74,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const item of DIRECTORY_ITEMS) {
       entries.push({
         url: `${baseUrl}/${loc.code}/directory/${item.slug}`,
-        lastModified: ULTIMA_REVISAO,
+        lastModified: REV.directory,
         changeFrequency: 'weekly',
         priority: 0.7,
       });
@@ -82,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Guias e o índice deles
     entries.push({
       url: `${baseUrl}/${loc.code}/guides`,
-      lastModified: ULTIMA_REVISAO,
+      lastModified: REV.guides,
       changeFrequency: 'weekly',
       priority: 0.8,
     });
@@ -98,7 +117,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Índice de ferramentas
     entries.push({
       url: `${baseUrl}/${loc.code}/tools`,
-      lastModified: ULTIMA_REVISAO,
+      lastModified: REV.tools,
       changeFrequency: 'weekly',
       priority: 0.8,
     });

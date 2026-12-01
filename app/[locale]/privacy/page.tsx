@@ -7,7 +7,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     alternates: { canonical: canonical(`/${locale}/privacy`) },
     title: 'Privacy Policy & Data Protection',
-    description: 'What World Tools Hub stores and what it does not: local file processing, the cookies Google AdSense and Analytics set, and the rights you can exercise by email.',
+    description: 'What this site stores and what it does not: local file processing, the cookies AdSense and Analytics set, and the rights you can use.',
   };
 }
 
@@ -28,7 +28,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
               Privacy Policy
             </h1>
             <p className="text-xs text-[var(--color-ink-muted)] mt-2">
-              Last updated: November 10, 2026 · Applies to the English edition at iatools.online
+              Last updated: October 18, 2026 · Applies to the English edition at iatools.online
             </p>
           </div>
 

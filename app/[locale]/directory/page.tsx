@@ -15,9 +15,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const url = `${BASE}/${locale}/directory`;
   return {
-    title: 'AI Tools Directory — 10 Services Compared by Pricing',
+    title: 'AI Tools Directory — 10 Services Compared',
     description:
-      'Ten commercial AI services for writing, video, image, voice and productivity, each with its November 2026 prices, the case for not buying it, and what to use instead.',
+      'Ten AI services compared by price: what each plan costs in November 2026, what it does not include, and when it is the wrong buy.',
     alternates: { canonical: url },
   };
 }

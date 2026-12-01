@@ -42,8 +42,8 @@ export interface Guide {
 export const GUIDES: Record<string, Guide> = {
   'how-to-choose-a-tool': {
     slug: 'how-to-choose-a-tool',
-    title: 'How to choose a paid tool without getting burned',
-    metaTitle: 'How to Choose a Tool Without Getting Burned: 7 Questions',
+    title: 'How to Choose a Paid Tool Without Getting Burned',
+    metaTitle: 'How to Choose a Paid Tool: 7 Questions',
     metaDescription:
       'Seven questions to ask before paying for any software or product, from someone who lists tools for a living. Three minutes that prevent most buyer regret.',
     keyword: 'how to choose software tool',
@@ -143,8 +143,8 @@ export const GUIDES: Record<string, Guide> = {
   },
   'first-email-tool': {
     slug: 'first-email-tool',
-    title: 'How to pick your first email tool without overpaying',
-    metaTitle: 'First Email Tool: 6 Questions Before You Subscribe',
+    title: 'How to Pick a First Email Tool Without Overpaying',
+    metaTitle: 'First Email Tool: 6 Questions to Ask',
     metaDescription:
       'Most people buy an email platform months before they need one, then pay for features they never open. Six questions to answer before the subscription.',
     keyword: 'first email marketing tool',
@@ -244,8 +244,8 @@ export const GUIDES: Record<string, Guide> = {
 
   'how-affiliate-commissions-work': {
     slug: 'how-affiliate-commissions-work',
-    title: 'How affiliate commissions actually work',
-    metaTitle: 'How Affiliate Commissions Work (And How To Spot a Bad Site)',
+    title: 'How Affiliate Commissions Actually Work',
+    metaTitle: 'How Affiliate Commissions Actually Work',
     metaDescription:
       'Where the money comes from, who pays it, why your price never changes, and how to tell an honest recommendation from a paid ranking. No jargon.',
     keyword: 'how affiliate commissions work',
@@ -343,10 +343,10 @@ export const GUIDES: Record<string, Guide> = {
   },
   'gamma-vs-canva': {
     slug: 'gamma-vs-canva',
-    title: 'Gamma vs Canva: which one actually fits your work',
-    metaTitle: 'Gamma vs Canva (November 2026): Which One to Pay For',
+    title: 'Gamma vs Canva: Which One Fits Your Work',
+    metaTitle: 'Gamma vs Canva: Which One to Pay For',
     metaDescription:
-      'Gamma starts at $9/month and Canva Pro at $18. We compared both on official pricing checked in November 2026: what each one is actually for, where each breaks down, and which to skip.',
+      'Gamma starts at $9/month and Canva Pro at $18. We compared both on official pricing checked in November 2026: who each one fits, and where each falls short.',
     keyword: 'gamma vs canva',
     updated: '2026-11-10',
     readingMinutes: 9,

@@ -41,7 +41,7 @@ export interface DirectoryDetail {
 
 export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   jasper: {
-    metaTitle: 'Jasper AI Pricing (2026): Creator, Pro and Business Explained',
+    metaTitle: 'Jasper AI Pricing 2026: Creator, Pro, Business',
     metaDescription:
       'What Jasper AI costs in November 2026: Creator $39-49, Pro $59-69, Business custom. What each plan includes, what it does not, and when it is the wrong buy.',
     updated: '2026-11-10',
@@ -99,7 +99,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   runway: {
-    metaTitle: 'Runway Pricing (2026): What Credits Actually Buy You',
+    metaTitle: 'Runway Pricing 2026: Plans and Credits',
     metaDescription:
       'Runway costs $15/mo Standard, $35 Pro, $95 Unlimited in November 2026 — and the credit maths matters more than the sticker price. Full breakdown per plan.',
     updated: '2026-11-10',
@@ -158,7 +158,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   midjourney: {
-    metaTitle: 'Midjourney Pricing (2026): Fast GPU Hours Explained',
+    metaTitle: 'Midjourney Pricing 2026: Basic to Mega',
     metaDescription:
       'Midjourney costs $10 Basic, $30 Standard, $60 Pro, $120 Mega in November 2026, billed in fast GPU hours. No free plan. What each tier really allows.',
     updated: '2026-11-10',
@@ -217,7 +217,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   elevenlabs: {
-    metaTitle: 'ElevenLabs Pricing (2026): Characters, Minutes and Limits',
+    metaTitle: 'ElevenLabs Pricing 2026: Free to Business',
     metaDescription:
       'ElevenLabs pricing in November 2026: free 10,000 characters, Starter $5, Creator $22, Pro $99. What the quotas mean in minutes and where the free tier stops.',
     updated: '2026-11-10',
@@ -276,7 +276,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   'notion-ai': {
-    metaTitle: 'Notion AI Pricing (2026): Why the $10 Add-On Is Gone',
+    metaTitle: 'Notion AI Pricing 2026: Plans and Add-on',
     metaDescription:
       'Full Notion AI now needs the Business plan at $20 per member per month — the $10 add-on is gone. What changed, what it costs, and who should skip it.',
     updated: '2026-11-10',
@@ -333,7 +333,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
     ],
   },
   'github-copilot': {
-    metaTitle: 'GitHub Copilot Pricing (2026): Free, Pro $10, Pro+ $39',
+    metaTitle: 'GitHub Copilot Pricing 2026: Free vs Pro',
     metaDescription:
       'GitHub Copilot costs $0 Free, $10 Pro, $39 Pro+, $100 Max, $19 per seat Business in November 2026. What AI credits mean and when it is not worth paying.',
     updated: '2026-11-10',
@@ -393,7 +393,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   'copy-ai': {
-    metaTitle: 'Copy.ai Pricing (2026): Free 2,000 Words and the $249 Jump',
+    metaTitle: 'Copy.ai Pricing 2026: Free to Advanced',
     metaDescription:
       'Copy.ai costs $0 free (2,000 words/mo), $49 Starter, $249 Advanced in November 2026. What the free tier really covers and why the price jump decides the buy.',
     updated: '2026-11-10',
@@ -451,7 +451,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   pika: {
-    metaTitle: 'Pika Labs Pricing (2026): $10 Starter and the Free Tier Trap',
+    metaTitle: 'Pika Labs Pricing 2026: What Credits Buy',
     metaDescription:
       'Pika costs $10 Starter, $35 Creator, $95 Fancy in November 2026. Reports on the free tier disagree — here is how to check, and when Pika beats Runway.',
     updated: '2026-11-10',
@@ -509,7 +509,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   'canva-magic': {
-    metaTitle: 'Canva Pro Pricing (2026): What Magic Studio Adds for $15',
+    metaTitle: 'Canva Pro Pricing 2026: Magic Studio Value',
     metaDescription:
       'Canva Pro costs about $15/mo monthly or $120/year in November 2026. What Magic Studio AI includes, the credit limits, and when the free plan is enough.',
     updated: '2026-11-10',
@@ -568,7 +568,7 @@ export const DIRECTORY_DETAILS: Record<string, DirectoryDetail> = {
   },
 
   'otter-ai': {
-    metaTitle: 'Otter.ai Pricing (2026): 300 Free Minutes and the 30-Minute Cap',
+    metaTitle: 'Otter.ai Pricing 2026: Free vs Pro',
     metaDescription:
       'Otter.ai pricing in November 2026: free 300 min/mo but 30-min cap per conversation, Pro $16.99 or $8.33 annual, Business $30/user. Where it stops working.',
     updated: '2026-11-10',

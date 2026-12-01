@@ -18,9 +18,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   return {
-    title: 'All Free Browser Tools — 16 Utilities, No Upload, No Account',
+    title: 'All Free Browser Tools — 16 Utilities, No Upload',
     description:
-      'Every tool on World Tools Hub in one page: PDF, image, text, security and calculator utilities. All 16 run entirely in your browser — nothing is uploaded to a server.',
+      'All 16 free tools in one page: PDF, image, text, security and calculators. Every one runs in your browser — nothing is uploaded.',
     alternates: { canonical: `${BASE}/${locale}/tools` },
   };
 }

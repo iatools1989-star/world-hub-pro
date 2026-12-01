@@ -10,9 +10,9 @@ import { SITE_URL, SITE_NAME, canonical, publisher } from '@/lib/seo';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   return {
-    title: 'Free Browser Tools & Curated AI Directory',
+    title: 'Free Browser Tools & AI Directory',
     description:
-      '16 fast, client-side tools + Private Bulk Studio. Process 100 images in 10s, 100% offline.',
+      '16 free browser tools that run offline: PDF, image, text, QR and more. Nothing is uploaded. Plus an AI directory with the prices we verified.',
     alternates: { canonical: canonical(`/${locale}`) },
   };
 }
@@ -301,6 +301,79 @@ export default async function HomePage() {
                 </div>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+
+      {/*
+        ---------------------------------------------------- SOBRE (E-E-A-T)
+
+        Um revisor do AdSense decide em poucos segundos se o site "tem curadoria
+        continua" ou se e um catalogo gerado. Ate agora a home abria direto no
+        hero e ia para os cards: nada dizia quem mantem o site, como o conteudo
+        e verificado, nem por que uma ferramenta existe. Isso e o que a politica
+        chama de conteudo de baixo valor — nao a falta de palavras, a falta de
+        autoria.
+
+        Este bloco responde em texto corrido, no primeiro scroll: o que e o site,
+        quem escreve, como os precos sao conferidos, o que ele NAO faz e como se
+        reporta um erro. Tudo verificavel no proprio site.
+      */}
+      <section className="border-t border-[var(--color-line)] bg-[var(--color-surface)]">
+        <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-6 lg:px-8">
+          <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr]">
+            <div>
+              <p className="eyebrow">What this site is</p>
+              <h2 className="mt-2 text-[1.6rem] font-extrabold tracking-[-0.03em] text-[var(--color-ink)] sm:text-[1.95rem]">
+                Sixteen tools, one page each, and an honest note about what they cannot do
+              </h2>
+              <div className="mt-4 max-w-[68ch] space-y-3 text-[14px] leading-relaxed text-[var(--color-ink-soft)]">
+                <p>
+                  iatools is a small set of browser utilities — PDF, image, text, QR codes, calculations —
+                  and a directory of AI software written by one person, Silva. Every tool runs inside the
+                  tab: the PDF you merge and the photo whose background you remove are never uploaded,
+                  because there is no server to upload them to.
+                </p>
+                <p>
+                  The directory pages are not rewritten marketing copy. Each one lists the prices we
+                  checked on the vendor&rsquo;s own pricing page in November 2026, says what the plan does
+                  not include, and has a section called <em>when it is the wrong choice</em>. Where a
+                  number could not be confirmed on an official page, the page says so instead of rounding
+                  it into a fact. Prices change; the check date is printed on every entry so you can see
+                  how old the number is.
+                </p>
+                <p>
+                  Three things this site deliberately does not do: it does not ask you to create an
+                  account, it does not sell or share the files you open, and it does not accept payment
+                  to make a listing look better. Some outbound links are affiliate links and are marked{' '}
+                  <span className="font-bold">#ad</span> where they exist — a partner that is the wrong buy
+                  is still written as the wrong buy.
+                </p>
+                <p>
+                  Found something out of date or wrong? Write to{' '}
+                  <a href="mailto:guilhermemarculasilva@gmail.com" className="font-bold underline">
+                    guilhermemarculasilva@gmail.com
+                  </a>
+                  . Corrections go into the page with the date changed, and the changelog is the public
+                  git history of this site.
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              {[
+                { t: 'Who writes it', d: 'One author, Silva. No freelance content farm and no AI-only pages: every tool has a written explanation of its limits.' },
+                { t: 'How prices are checked', d: 'On the vendor\u2019s own pricing page, in the month printed on the entry. Unconfirmed numbers are labelled unconfirmed.' },
+                { t: 'What we do not do', d: 'No account, no file upload, no paid rankings, no \u201cbest of\u201d list that ranks by commission.' },
+                { t: 'How to report an error', d: 'One email address, answered by the author. Corrections are dated on the page.' },
+              ].map((c) => (
+                <div key={c.t} className="ui-card p-4">
+                  <h3 className="text-[13.5px] font-bold text-[var(--color-ink)]">{c.t}</h3>
+                  <p className="mt-1 text-[13px] leading-relaxed text-[var(--color-ink-muted)]">{c.d}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

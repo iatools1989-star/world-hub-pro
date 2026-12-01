@@ -6,8 +6,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   return {
     alternates: { canonical: canonical(`/${locale}/about`) },
-    title: 'About World Tools Hub - Privacy-First Web Utilities',
-    description: 'Learn about World Tools Hub, our browser-native computing architecture, privacy commitment, and editorial curation process for artificial intelligence software.',
+    title: 'About iatools — Privacy-First Web Utilities',
+    description: 'Who runs iatools, how the browser-native tools work, how AI prices are checked, and the rules we follow when a tool is not worth paying for.',
   };
 }
 
