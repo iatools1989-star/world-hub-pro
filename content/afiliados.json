@@ -6,7 +6,10 @@
       "nome": "ElevenLabs",
       "rede": "PartnerStack",
       "cadastro": "https://elevenlabs.io/affiliates",
-      "dominios": ["elevenlabs.io", "www.elevenlabs.io"],
+      "dominios": [
+        "elevenlabs.io",
+        "www.elevenlabs.io"
+      ],
       "comissao": "22% por 12 meses nos planos Starter/Creator/Pro/Scale; 11% no Business; nada no Enterprise",
       "cookie": "90 dias (nao publicado oficialmente)",
       "payout": "mensal, minimo US$ 5, apos 90 dias de carencia",
@@ -14,14 +17,20 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["text-to-speech", "directory/elevenlabs"],
+      "ondeAparece": [
+        "text-to-speech",
+        "directory/elevenlabs"
+      ],
       "nota": "O melhor programa do site: 22% recorrente por 12 meses. Um Pro de US$ 99/mes rende ~US$ 261 por indicacao. Aprove a pagina Text to Speech como entrada."
     },
     "jasper": {
       "nome": "Jasper AI",
       "rede": "PartnerStack (antes FirstPromoter)",
       "cadastro": "https://www.jasper.ai/partners",
-      "dominios": ["jasper.ai", "www.jasper.ai"],
+      "dominios": [
+        "jasper.ai",
+        "www.jasper.ai"
+      ],
       "comissao": "25% a 30% por 12 meses (30% exige volume de 100 indicacoes em 12 meses)",
       "cookie": "30 a 60 dias, dependendo da fonte consultada",
       "payout": "mensal, via PayPal, a partir de US$ 25",
@@ -29,14 +38,19 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/jasper"],
+      "ondeAparece": [
+        "directory/jasper"
+      ],
       "nota": "Enterprise/Business nao comissiona. Confirmar taxa e cookie no painel depois de aprovado."
     },
     "copy-ai": {
       "nome": "Copy.ai",
       "rede": "PartnerStack",
       "cadastro": "https://www.copy.ai/affiliates",
-      "dominios": ["copy.ai", "www.copy.ai"],
+      "dominios": [
+        "copy.ai",
+        "www.copy.ai"
+      ],
       "comissao": "~45% no primeiro ano (numero reportado por diretorios; nao publicado pela empresa)",
       "cookie": "60 dias (reportado)",
       "payout": "mensal via PartnerStack; minimo reportado de US$ 50 (nao publicado)",
@@ -44,59 +58,66 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["word-counter", "directory/copy-ai"],
+      "ondeAparece": [
+        "word-counter",
+        "directory/copy-ai"
+      ],
       "nota": "Taxa alta mas nao confirmada em fonte oficial. Usar o numero que aparecer no painel, nao o do diretorio."
     },
     "canva-magic": {
       "nome": "Canva (Magic Studio / Pro)",
-      "rede": "Impact",
-      "cadastro": "https://www.canva.com/affiliates/",
-      "dominios": ["canva.com", "www.canva.com", "canva.link"],
-      "comissao": "~US$ 36 por assinatura Pro anual (equivale a ~30% do plano)",
-      "cookie": "30 dias",
+      "rede": "Impact (so para membros do Canvassador)",
+      "cadastro": "https://www.canva.com/help/canva-affiliate-marketing-program/",
+      "dominios": [
+        "canva.com",
+        "www.canva.com",
+        "canva.link"
+      ],
+      "comissao": "nao publicada; beneficios de afiliado restritos a membros aprovados do Canvassador Program",
+      "cookie": "nao publicado",
       "payout": "via Impact",
-      "aceitaBrasil": "verificar no cadastro",
-      "status": "pendente",
+      "aceitaBrasil": "-",
+      "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["qr-generator", "color-picker", "image-compressor", "resume-builder", "bulk-studio", "directory/canva-magic"],
-      "nota": "Programa antigo exigia audiencia grande para aprovar. Se recusar, o CTA continua como link direto, sem #ad."
-    },
-    "adobe": {
-      "nome": "Adobe (Acrobat / Document Cloud)",
-      "rede": "Impact / Partnerize",
-      "cadastro": "https://www.adobe.com/affiliates.html",
-      "dominios": ["adobe.com", "www.adobe.com", "adobe.prf.hn"],
-      "comissao": "85% do primeiro mes em plano mensal; 8,33% do primeiro ano em plano anual",
-      "cookie": "30 dias",
-      "payout": "minimo US$ 50",
-      "aceitaBrasil": "verificar no cadastro",
-      "status": "pendente",
-      "id": "",
-      "link": "",
-      "ondeAparece": ["pdf-to-jpg", "jpg-to-pdf"],
-      "nota": "Maior comissao percentual do site. As duas ferramentas de PDF -> imagem e imagem -> PDF sao a porta de entrada natural."
+      "ondeAparece": [
+        "qr-generator",
+        "color-picker",
+        "image-compressor",
+        "resume-builder",
+        "bulk-studio",
+        "directory/canva-magic"
+      ],
+      "nota": "VERIFICADO 10/11/2026: o programa aberto no Impact acabou. O Canvassador Program e o unico caminho e esta FECHADO para candidaturas. Nao ha como se cadastrar hoje. Manter a pagina como recomendacao editorial sem comissao."
     },
     "removebg": {
-      "nome": "remove.bg",
-      "rede": "nao confirmado",
-      "cadastro": "https://www.remove.bg/affiliates",
-      "dominios": ["remove.bg", "www.remove.bg"],
-      "comissao": "verificar (nao confirmado em fonte publica)",
-      "cookie": "verificar",
-      "payout": "verificar",
-      "aceitaBrasil": "verificar",
-      "status": "pendente",
+      "nome": "remove.bg (encerrado)",
+      "rede": "PartnerStack (encerrado)",
+      "cadastro": "https://www.canva.com/help/removebg-migrated-to-canva/",
+      "dominios": [
+        "remove.bg",
+        "www.remove.bg"
+      ],
+      "comissao": "nao existe mais: o programa de afiliado terminou em 01/12/2026",
+      "cookie": "-",
+      "payout": "-",
+      "aceitaBrasil": "-",
+      "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["remove-bg"],
-      "nota": "Nao achei confirmacao de programa ativo. Se nao existir, marcar como sem-programa e o CTA segue sem #ad."
+      "ondeAparece": [
+        "remove-bg"
+      ],
+      "nota": "VERIFICADO 10/11/2026: em 01/12/2026 o site remove.bg fechou, o self-serve API parou e o programa de afiliado terminou. A remocao de fundo migrou para o Canva (que tambem nao aceita afiliado novo). CTA trocado para Photoroom."
     },
     "smallpdf": {
       "nome": "Smallpdf",
       "rede": "sem programa publico ativo",
       "cadastro": "https://smallpdf.com",
-      "dominios": ["smallpdf.com", "www.smallpdf.com"],
+      "dominios": [
+        "smallpdf.com",
+        "www.smallpdf.com"
+      ],
       "comissao": "nao paga comissao (programa publico inativo)",
       "cookie": "-",
       "payout": "-",
@@ -104,14 +125,20 @@
       "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["compress-pdf", "merge-pdf"],
-      "nota": "Fontes de 2026 dizem que o programa esta inativo. Nao prometer comissao aqui. Alternativa: trocar o CTA por Adobe Acrobat, que paga."
+      "ondeAparece": [
+        "compress-pdf",
+        "merge-pdf"
+      ],
+      "nota": "Programa publico inativo (verificado 10/11/2026). Alternativa com programa aberto: Adobe Acrobat (85% do 1o mes) ou PDF.co (30% recorrente por 12 meses). Nao prometer comissao da Smallpdf."
     },
     "midjourney": {
       "nome": "Midjourney",
       "rede": "sem programa publico de comissao",
       "cadastro": "https://www.midjourney.com",
-      "dominios": ["midjourney.com", "www.midjourney.com"],
+      "dominios": [
+        "midjourney.com",
+        "www.midjourney.com"
+      ],
       "comissao": "nao paga comissao",
       "cookie": "-",
       "payout": "-",
@@ -119,14 +146,19 @@
       "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/midjourney"],
+      "ondeAparece": [
+        "directory/midjourney"
+      ],
       "nota": "Monetizar essa pagina por trafego (AdSense) e por link para uma alternativa que paga."
     },
     "runway": {
       "nome": "Runway",
       "rede": "sem programa publico de comissao",
       "cadastro": "https://runwayml.com",
-      "dominios": ["runwayml.com", "www.runwayml.com"],
+      "dominios": [
+        "runwayml.com",
+        "www.runwayml.com"
+      ],
       "comissao": "nao paga comissao (o Creative Partners Program da creditos, nao dinheiro)",
       "cookie": "-",
       "payout": "-",
@@ -134,14 +166,19 @@
       "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/runway"],
+      "ondeAparece": [
+        "directory/runway"
+      ],
       "nota": "Mesmo caso do Midjourney."
     },
     "pika": {
       "nome": "Pika Labs",
       "rede": "verificar",
       "cadastro": "https://pika.art",
-      "dominios": ["pika.art", "www.pika.art"],
+      "dominios": [
+        "pika.art",
+        "www.pika.art"
+      ],
       "comissao": "verificar",
       "cookie": "verificar",
       "payout": "verificar",
@@ -149,14 +186,19 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/pika"],
+      "ondeAparece": [
+        "directory/pika"
+      ],
       "nota": "Nao confirmado."
     },
     "otter-ai": {
       "nome": "Otter.ai",
       "rede": "verificar",
       "cadastro": "https://otter.ai",
-      "dominios": ["otter.ai", "www.otter.ai"],
+      "dominios": [
+        "otter.ai",
+        "www.otter.ai"
+      ],
       "comissao": "verificar",
       "cookie": "verificar",
       "payout": "verificar",
@@ -164,14 +206,21 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/otter-ai"],
+      "ondeAparece": [
+        "directory/otter-ai"
+      ],
       "nota": "Nao confirmado. Otter ja teve programa; confirmar se esta ativo em 2026."
     },
     "notion-ai": {
       "nome": "Notion AI",
       "rede": "verificar (Notion teve programa via PartnerStack)",
       "cadastro": "https://www.notion.so/affiliates",
-      "dominios": ["notion.so", "www.notion.so", "notion.com", "www.notion.com"],
+      "dominios": [
+        "notion.so",
+        "www.notion.so",
+        "notion.com",
+        "www.notion.com"
+      ],
       "comissao": "verificar",
       "cookie": "verificar",
       "payout": "verificar",
@@ -179,14 +228,19 @@
       "status": "pendente",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/notion-ai"],
+      "ondeAparece": [
+        "directory/notion-ai"
+      ],
       "nota": "Nao confirmado."
     },
     "github-copilot": {
       "nome": "GitHub Copilot",
       "rede": "sem programa proprio de comissao",
       "cadastro": "https://github.com/features/copilot",
-      "dominios": ["github.com", "www.github.com"],
+      "dominios": [
+        "github.com",
+        "www.github.com"
+      ],
       "comissao": "nao paga comissao por indicacao",
       "cookie": "-",
       "payout": "-",
@@ -194,14 +248,22 @@
       "status": "sem-programa",
       "id": "",
       "link": "",
-      "ondeAparece": ["directory/github-copilot"],
+      "ondeAparece": [
+        "directory/github-copilot"
+      ],
       "nota": "Nao inventar programa. Monetizar por AdSense."
     },
     "amazon": {
       "nome": "Amazon Associates",
       "rede": "Amazon Associates (direto)",
       "cadastro": "https://associados.amazon.com.br",
-      "dominios": ["amazon.com.br", "www.amazon.com.br", "amazon.com", "www.amazon.com", "amzn.to"],
+      "dominios": [
+        "amazon.com.br",
+        "www.amazon.com.br",
+        "amazon.com",
+        "www.amazon.com",
+        "amzn.to"
+      ],
       "comissao": "1% a 10% conforme a categoria",
       "cookie": "24 horas",
       "payout": "deposito, minimo local",
@@ -209,8 +271,96 @@
       "status": "pendente",
       "id": "iatools06-20",
       "link": "",
-      "ondeAparece": ["guias de equipamento (a criar)"],
+      "ondeAparece": [
+        "guias de equipamento (a criar)"
+      ],
       "nota": "Tag iatools06-20. Nao tem encaixe nas ferramentas do site; serve para guias de equipamento (mesa, microfone, webcam). Cookie de 24h exige trafego que compra na hora."
+    },
+    "photoroom": {
+      "nome": "Photoroom",
+      "rede": "Awin",
+      "cadastro": "https://www.photoroom.com/affiliates",
+      "dominios": [
+        "photoroom.com",
+        "www.photoroom.com"
+      ],
+      "comissao": "20% nos planos Pro anual, Max e Ultra (mensal e anual)",
+      "cookie": "30 dias (Awin)",
+      "payout": "via Awin, conforme o contrato da rede",
+      "aceitaBrasil": "verificar no cadastro da Awin",
+      "status": "pendente",
+      "id": "",
+      "link": "",
+      "ondeAparece": [
+        "remove-bg"
+      ],
+      "nota": "Substitui o remove.bg, que encerrou o programa em 01/12/2026. Recebe a API do remove.bg com os mesmos nomes de campo, entao o publico que tinha chave de API migra para ca. Exige conta aprovada na Awin."
+    },
+    "pixelcut": {
+      "nome": "Pixelcut",
+      "rede": "Dub",
+      "cadastro": "https://www.pixelcut.ai/affiliate",
+      "dominios": [
+        "pixelcut.ai",
+        "www.pixelcut.ai"
+      ],
+      "comissao": "30% de todas as pagamentos nos primeiros 12 meses, sem teto",
+      "cookie": "60 dias, first click",
+      "payout": "PayPal, dia 15 de cada mes, minimo US$ 20",
+      "aceitaBrasil": "sim (PayPal) - confirmar no cadastro",
+      "status": "pendente",
+      "id": "",
+      "link": "",
+      "ondeAparece": [
+        "remove-bg",
+        "image-compressor"
+      ],
+      "nota": "MELHOR ENTRADA DO SITE: aprovacao automatica, sem analise manual, sem exigencia de audiencia. Cadastrar hoje. Atencao: cliques vindos de buscadores (Google/Bing/Baidu/Yandex, inclusive anuncios) NAO comissionam - o trafego organico do site e justamente esse, entao o programa deve render pouco no trafego do Google e bem em links de dentro da pagina. Medir antes de investir."
+    },
+    "pdfco": {
+      "nome": "PDF.co",
+      "rede": "Rewardful (programa proprio)",
+      "cadastro": "https://pdf.co/affiliate-program",
+      "dominios": [
+        "pdf.co",
+        "www.pdf.co"
+      ],
+      "comissao": "30% recorrente por 12 meses em qualquer plano pago",
+      "cookie": "60 dias",
+      "payout": "banco/PayPal/Wise, minimo US$ 100, 30 dias apos a venda",
+      "aceitaBrasil": "verificar no cadastro",
+      "status": "pendente",
+      "id": "",
+      "link": "",
+      "ondeAparece": [
+        "compress-pdf",
+        "merge-pdf",
+        "pdf-to-jpg",
+        "jpg-to-pdf"
+      ],
+      "nota": "Aprovacao instantanea, sem precisar ser cliente. E o substituto natural da Smallpdf (que nao paga) e um reforco do Adobe nas 4 ferramentas de PDF. Minimo de US$ 100 e mais alto; juntar antes de pedir saque."
+    },
+    "adobe": {
+      "nome": "Adobe (Acrobat / Document Cloud)",
+      "rede": "Impact / Partnerize",
+      "cadastro": "https://www.adobe.com/affiliates.html",
+      "dominios": [
+        "adobe.com",
+        "www.adobe.com",
+        "adobe.prf.hn"
+      ],
+      "comissao": "85% do primeiro mes em plano mensal; 8,33% do primeiro ano em plano anual",
+      "cookie": "30 dias",
+      "payout": "minimo US$ 50",
+      "aceitaBrasil": "verificar no cadastro",
+      "status": "pendente",
+      "id": "",
+      "link": "",
+      "ondeAparece": [
+        "pdf-to-jpg",
+        "jpg-to-pdf"
+      ],
+      "nota": "Maior comissao percentual do site. As duas ferramentas de PDF -> imagem e imagem -> PDF sao a porta de entrada natural."
     }
   }
 }

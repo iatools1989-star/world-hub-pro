@@ -117,7 +117,7 @@ export function rotuloDoDinheiro(slug: string): string | null {
   const p = PROGRAMAS[slug];
   if (!p) return null;
   if (p.status === 'sem-programa') {
-    return `We have no affiliate partnership with ${p.nome}. There is no commission on this link — we link to it because it is relevant, and the page is funded by display ads.`;
+    return `We have no affiliate partnership with ${p.nome}. There is no commission on this link — we link to it because it is relevant to the job.`;
   }
   return `No affiliate ID is attached to this link, so we earn nothing from your click. If we are approved for ${p.nome}'s partner program later, this page will say so before you click.`;
 }

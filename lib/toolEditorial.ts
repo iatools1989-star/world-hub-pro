@@ -333,12 +333,11 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
     notIdealFor:
       'If the PDF must stay print-ready — a press file with CMYK images and embedded fonts — compression will degrade it in ways that matter. Keep the original for print and compress only the copy you send by email.',
     cta: {
-      programa: 'smallpdf',
-      partner: 'Smallpdf',
-      body: 'If you compress PDFs in volume or need it inside a workflow with a phone app, a dedicated service may be worth it. Smallpdf is the one we list for that. The button goes to the official page.',
-      label: 'See Smallpdf plans',
-      href: '/go/smallpdf',
-      monetized: false
+      programa: 'pdfco',
+      partner: 'PDF.co',
+      body: 'If you compress PDFs in volume, or the step after compressing is automated — invoices arriving by email, files going into a system — an API does that without a person clicking. PDF.co is the one we list for it.',
+      label: 'See PDF.co pricing',
+      href: '/go/pdfco',
     },
     updated: '2026-11-23',
     related: [
@@ -364,12 +363,11 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
     notIdealFor:
       'Password-protected PDFs must be unlocked before they can be merged, and encrypted files will be rejected rather than quietly altered. Some merged files also lose their individual bookmarks — check the result if navigation matters.',
     cta: {
-      programa: 'smallpdf',
-      partner: 'Smallpdf',
-      body: 'For merging on a phone, or merging inside a document workflow with OCR and signing, a dedicated service covers ground this tool does not. Commission disclosed before the click.',
-      label: 'See Smallpdf plans',
-      href: '/go/smallpdf',
-      monetized: false
+      programa: 'pdfco',
+      partner: 'PDF.co',
+      body: 'For merging inside an automated workflow — hundreds of files a day, output into a system rather than a download folder — a document API covers ground this tool does not.',
+      label: 'See PDF.co pricing',
+      href: '/go/pdfco',
     },
     updated: '2026-11-23',
     related: [
@@ -395,12 +393,11 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
     notIdealFor:
       'Fine detail is where local processing shows its limit. Stray hair, semi-transparent fabric, glass and reflections need a model trained for cut-outs, and results from any browser-based method will show rough edges that a specialist service handles better.',
     cta: {
-      programa: 'removebg',
-      partner: 'remove.bg',
-      body: 'If you need clean edges on hair or glass, or you process hundreds of product images, a dedicated service will do better on those specific cases. We earn a commission if you buy credits through our link.',
-      label: 'Compare remove.bg credits',
-      href: '/go/removebg',
-      monetized: false
+      programa: 'photoroom',
+      partner: 'Photoroom',
+      body: 'If you need clean edges on hair or glass, or you process hundreds of product images, a trained service does better on exactly those cases. Photoroom handles cut-outs in volume and has an API for it.',
+      label: 'See Photoroom pricing',
+      href: '/go/photoroom',
     },
     updated: '2026-11-23',
     related: [
@@ -572,11 +569,11 @@ export const TOOL_EDITORIAL: Record<string, ToolEditorial> = {
     notIdealFor:
       'Very large batches on a modest machine will stall the browser tab while it works; there is no server to offload to. On a phone or a laptop with little memory, split the folder into smaller runs.',
     cta: {
-      programa: 'canva-magic',
-      partner: 'Canva',
-      body: 'If the batch is going into a storefront or a social template, Canva applies one layout across many images, which is often the step after resizing.',
-      label: 'See Canva batch tools',
-      href: '/en/directory/canva-magic',
+      programa: 'pixelcut',
+      partner: 'Pixelcut',
+      body: 'If the batch also needs the background removed or the photos cleaned up for a listing, Pixelcut does that in bulk on a phone as well as a browser — the part this tool deliberately does not attempt.',
+      label: 'See Pixelcut pricing',
+      href: '/go/pixelcut',
     },
     updated: '2026-11-23',
     related: [

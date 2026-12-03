@@ -5,8 +5,10 @@ import { destinoDoPrograma, listarProgramas } from '@/lib/afiliados';
 const FALLBACK_AFFILIATES: Record<string, string> = {
   adobe: 'https://www.adobe.com/acrobat/online.html',
   smallpdf: 'https://smallpdf.com',
-  removebg: 'https://www.removebg.com',
   elevenlabs: 'https://elevenlabs.io',
+  photoroom: 'https://www.photoroom.com',
+  pixelcut: 'https://www.pixelcut.ai',
+  pdfco: 'https://pdf.co',
 };
 
 /**
@@ -35,9 +37,12 @@ const ALLOWED_HOSTS = new Set([
   'adobe.com',
   'www.adobe.com',
   'smallpdf.com',
-  'remove.bg',
-  'www.remove.bg',
-  'www.removebg.com',
+  'photoroom.com',
+  'www.photoroom.com',
+  'pixelcut.ai',
+  'www.pixelcut.ai',
+  'pdf.co',
+  'www.pdf.co',
 ]);
 
 /**
