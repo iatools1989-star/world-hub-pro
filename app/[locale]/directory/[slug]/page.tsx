@@ -159,8 +159,8 @@ export default async function DirectoryPage({ params }: { params: Promise<{ loca
               <h3 className="font-bold text-[var(--color-ink)] mb-1">How this page is funded</h3>
               <p className="text-[var(--color-ink-muted)] text-xs leading-relaxed">
                 {aprovado(item.slug)
-                  ? 'Display advertising plus an affiliate commission if you subscribe through the button on the left. The commission never buys a better verdict: these pages disagree with the marketing copy on the vendors’ own sites, and a partner that is the wrong buy is written as the wrong buy.'
-                  : 'Display advertising and nothing else. We do not sell rankings or placements, and we do not accept payment to make a listing look better — which is why these pages disagree with the marketing copy on the vendors’ own sites.'}
+                  ? 'An affiliate commission if you subscribe through the button on the left. The commission never buys a better verdict: these pages disagree with the marketing copy on the vendors’ own sites, and a partner that is the wrong buy is written as the wrong buy. No listing here is paid for, and no ranking is for sale.'
+                  : 'Nothing, from you or from the vendor. There is no affiliate ID on this link, we take no payment for a listing and no ranking is for sale — which is why these pages disagree with the marketing copy on the vendors’ own sites.'}
               </p>
               <a
                 href={`/${locale}/affiliate-disclosure`}

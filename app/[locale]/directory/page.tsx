@@ -127,8 +127,8 @@ export default async function DirectoryIndexPage({ params }: { params: Promise<{
             </p>
             <p>
               What we will not do: invent a rating out of ten, quote a &ldquo;verified user&rdquo; count we cannot
-              check, promise a discount that does not exist, or sell a placement. The site is funded by display
-              advertising, which has no opinion about which tool you pick.
+              check, promise a discount that does not exist, or sell a placement. A listing here earns us nothing:
+              the only money in the site is an affiliate link, and only where the page says so in those words.
             </p>
           </div>
           <aside className="bg-[var(--color-surface-2)] dark:bg-zinc-900 border border-[var(--color-line)] rounded-[12px] p-5 self-start">

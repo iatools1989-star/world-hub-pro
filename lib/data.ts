@@ -74,18 +74,27 @@ export interface DirectoryItem {
   badge?: string;
   icon: string;
   affiliateUrl: string;
-  commission: string;
+  /**
+   * Chave do programa em `content/afiliados.json`. Vazio quando a ferramenta nao
+   * tem programa de afiliado aberto.
+   *
+   * Antes havia aqui um campo `commission` com valores inventados ("30%",
+   * "Tier 1", "Partner") — nenhum era real e nenhum vinha de fonte oficial.
+   * Como o campo nao era renderizado em lugar nenhum, o risco era o proximo
+   * editor acreditar nele. Trocado pela chave do registro verdadeiro.
+   */
+  programa: string;
 }
 
 export const DIRECTORY_ITEMS: DirectoryItem[] = [
-  { slug: 'jasper', name: 'Jasper AI', desc: 'Enterprise AI copywriter and content generator.', category: 'AI Writing', pricing: 'Paid', badge: 'Featured', icon: '✍️', affiliateUrl: 'https://jasper.ai', commission: '30%' },
-  { slug: 'runway', name: 'Runway', desc: 'Next-gen video generation and AI VFX suite.', category: 'AI Video', pricing: 'Freemium', badge: 'Featured', icon: '🎬', affiliateUrl: 'https://runwayml.com', commission: '$25' },
-  { slug: 'midjourney', name: 'Midjourney', desc: 'Ultra-photorealistic AI imagery generation model.', category: 'AI Image', pricing: 'Paid', icon: '🎨', affiliateUrl: 'https://midjourney.com', commission: 'Tier 1' },
-  { slug: 'elevenlabs', name: 'ElevenLabs', desc: 'Most realistic AI voice cloning & multilingual TTS.', category: 'AI Voice', pricing: 'Freemium', badge: 'Featured', icon: '🔊', affiliateUrl: 'https://elevenlabs.io', commission: '20%' },
-  { slug: 'notion-ai', name: 'Notion AI', desc: 'Seamless AI assistant integrated inside Notion docs.', category: 'Productivity', pricing: 'Freemium', icon: '📝', affiliateUrl: 'https://notion.so', commission: 'Partner' },
-  { slug: 'github-copilot', name: 'GitHub Copilot', desc: 'The world standard AI developer companion.', category: 'AI Code', pricing: 'Paid', icon: '💻', affiliateUrl: 'https://github.com/features/copilot', commission: 'Direct' },
-  { slug: 'copy-ai', name: 'Copy.ai', desc: 'GTM AI workflows and automated sales copywriting.', category: 'AI Writing', pricing: 'Free', icon: '📋', affiliateUrl: 'https://copy.ai', commission: '30%' },
-  { slug: 'pika', name: 'Pika Labs', desc: 'Ideate and generate fluid 3D & cinematic video clips.', category: 'AI Video', pricing: 'Freemium', icon: '🎥', affiliateUrl: 'https://pika.art', commission: 'Tier 1' },
-  { slug: 'canva-magic', name: 'Canva Magic Studio', desc: 'Design, presentation, and image AI utilities.', category: 'AI Image', pricing: 'Freemium', icon: '🎨', affiliateUrl: 'https://canva.com', commission: 'Tier 2' },
-  { slug: 'otter-ai', name: 'Otter.ai', desc: 'Automated meeting notes, summary and live transcription.', category: 'Productivity', pricing: 'Freemium', icon: '🎙️', affiliateUrl: 'https://otter.ai', commission: '15%' },
+  { slug: 'jasper', name: 'Jasper AI', desc: 'Enterprise AI copywriter and content generator.', category: 'AI Writing', pricing: 'Paid', badge: 'Featured', icon: '✍️', affiliateUrl: 'https://jasper.ai', programa: 'jasper' },
+  { slug: 'runway', name: 'Runway', desc: 'Next-gen video generation and AI VFX suite.', category: 'AI Video', pricing: 'Freemium', badge: 'Featured', icon: '🎬', affiliateUrl: 'https://runwayml.com', programa: '' },
+  { slug: 'midjourney', name: 'Midjourney', desc: 'Ultra-photorealistic AI imagery generation model.', category: 'AI Image', pricing: 'Paid', icon: '🎨', affiliateUrl: 'https://midjourney.com', programa: '' },
+  { slug: 'elevenlabs', name: 'ElevenLabs', desc: 'Most realistic AI voice cloning & multilingual TTS.', category: 'AI Voice', pricing: 'Freemium', badge: 'Featured', icon: '🔊', affiliateUrl: 'https://elevenlabs.io', programa: 'elevenlabs' },
+  { slug: 'notion-ai', name: 'Notion AI', desc: 'Seamless AI assistant integrated inside Notion docs.', category: 'Productivity', pricing: 'Freemium', icon: '📝', affiliateUrl: 'https://notion.so', programa: '' },
+  { slug: 'github-copilot', name: 'GitHub Copilot', desc: 'The world standard AI developer companion.', category: 'AI Code', pricing: 'Paid', icon: '💻', affiliateUrl: 'https://github.com/features/copilot', programa: '' },
+  { slug: 'copy-ai', name: 'Copy.ai', desc: 'GTM AI workflows and automated sales copywriting.', category: 'AI Writing', pricing: 'Free', icon: '📋', affiliateUrl: 'https://copy.ai', programa: 'copy-ai' },
+  { slug: 'pika', name: 'Pika Labs', desc: 'Ideate and generate fluid 3D & cinematic video clips.', category: 'AI Video', pricing: 'Freemium', icon: '🎥', affiliateUrl: 'https://pika.art', programa: '' },
+  { slug: 'canva-magic', name: 'Canva Magic Studio', desc: 'Design, presentation, and image AI utilities.', category: 'AI Image', pricing: 'Freemium', icon: '🎨', affiliateUrl: 'https://canva.com', programa: '' },
+  { slug: 'otter-ai', name: 'Otter.ai', desc: 'Automated meeting notes, summary and live transcription.', category: 'Productivity', pricing: 'Freemium', icon: '🎙️', affiliateUrl: 'https://otter.ai', programa: '' },
 ];
